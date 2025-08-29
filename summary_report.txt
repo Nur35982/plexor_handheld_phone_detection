@@ -1,0 +1,5 @@
+Phone Detection Summary
+Total Frames Processed: 80
+Frames with Phone Usage: 17
+Percentage of Phone Usage: 21.25%
+Log File: phone_usage_log.txt

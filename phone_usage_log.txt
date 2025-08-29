@@ -1,0 +1,20 @@
+Phone Usage Log
+Timestamp | Frame | Confidence
+----------------------------------------
+2025-08-29 13:36:48.852257 | Frame 2 | Confidence: 0.54
+2025-08-29 13:36:48.967150 | Frame 3 | Confidence: 0.60
+2025-08-29 13:36:49.107044 | Frame 4 | Confidence: 0.52
+2025-08-29 13:36:49.189993 | Frame 5 | Confidence: 0.39
+2025-08-29 13:36:49.269067 | Frame 6 | Confidence: 0.38
+2025-08-29 13:36:49.633051 | Frame 10 | Confidence: 0.33
+2025-08-29 13:36:49.941395 | Frame 14 | Confidence: 0.42
+2025-08-29 13:36:51.405480 | Frame 33 | Confidence: 0.33
+2025-08-29 13:36:51.625980 | Frame 36 | Confidence: 0.34
+2025-08-29 13:36:51.986731 | Frame 41 | Confidence: 0.31
+2025-08-29 13:36:52.643500 | Frame 50 | Confidence: 0.35
+2025-08-29 13:36:52.900352 | Frame 53 | Confidence: 0.31
+2025-08-29 13:36:52.985526 | Frame 54 | Confidence: 0.41
+2025-08-29 13:36:53.248581 | Frame 57 | Confidence: 0.43
+2025-08-29 13:36:53.315898 | Frame 58 | Confidence: 0.36
+2025-08-29 13:36:53.458675 | Frame 60 | Confidence: 0.36
+2025-08-29 13:36:54.583558 | Frame 75 | Confidence: 0.34
